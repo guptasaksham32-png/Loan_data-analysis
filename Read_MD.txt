@@ -1,0 +1,38 @@
+# Loan Data Analysis
+
+## Project Overview
+This project analyzes loan data to identify trends in loan amount,
+bank performance, interest rates and city-wise loan distribution.
+
+## Tools Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Jupyter Notebook
+
+## Key Analysis
+- Bank-wise total loan amount
+- City-wise loan distribution
+- Interest rate analysis
+- EMI analysis
+- Top performing banks
+
+## Dataset
+The dataset contains loan details including:
+- Loan Number
+- Customer Name
+- City
+- Bank Type
+- Interest Rate
+- Loan Amount
+- EMI
+
+## Project Files
+- `loan_analysis.ipynb` - Python analysis
+- `loan_data.xlsx` - Dataset
+- `dashboard.png` - Visualization
+
+## Skills Demonstrated
+Python | Pandas | Data Cleaning | Data Visualization | Exploratory Data Analysis
